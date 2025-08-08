@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Harbuz">
+  <defs>
+    <linearGradient id="rind" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#2ecc71"/>
+      <stop offset="1" stop-color="#27ae60"/>
+    </linearGradient>
+  </defs>
+  <!-- Slice base -->
+  <path d="M8 92 Q64 20 120 92 Z" fill="#e74c3c"/>
+  <!-- White pith -->
+  <path d="M8 92 Q64 28 120 92 Z" fill="#f5f5f5" opacity="0.9"/>
+  <!-- Green rind -->
+  <path d="M4 96 Q64 24 124 96 L124 104 L4 104 Z" fill="url(#rind)"/>
+  <!-- Seeds -->
+  <ellipse cx="40" cy="74" rx="4" ry="7" fill="#1a1a1a"/>
+  <ellipse cx="64" cy="62" rx="4" ry="7" fill="#1a1a1a"/>
+  <ellipse cx="88" cy="74" rx="4" ry="7" fill="#1a1a1a"/>
+</svg>
+
